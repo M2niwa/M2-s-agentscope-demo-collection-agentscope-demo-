@@ -1,0 +1,19 @@
+# 项目依赖包 / Project Dependencies
+
+# AgentScope框架 / AgentScope Framework
+agentscope>=1.0.0
+
+# 数据处理和Excel生成 / Data processing and Excel generation
+pandas>=1.5.0
+openpyxl>=3.0.0
+
+# 数据库处理 / Database processing
+SQLAlchemy>=1.4.0
+
+# 配置文件处理 / Configuration file processing
+PyYAML>=6.0
+
+# 图像处理和OCR识别 / Image processing and OCR recognition
+pytesseract>=0.3.10
+Pillow>=10.0.0
+opencv-python>=4.8.0

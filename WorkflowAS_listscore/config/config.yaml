@@ -1,0 +1,62 @@
+# 邮箱配置 / Email Configuration
+email:
+  # 接收邮件的邮箱配置 / Email configuration for receiving mails
+  receiver:
+    host: "imap.example.com"
+    port: 993
+    username: "your_email@example.com"
+    password: "your_password"
+    ssl: true
+  
+  # 发送邮件的邮箱配置 / Email configuration for sending mails
+  sender:
+    host: "smtp.example.com"
+    port: 587
+    username: "your_email@example.com"
+    password: "your_password"
+    ssl: true
+
+# 数据库配置 / Database Configuration
+database:
+  host: "localhost"
+  port: 3306
+  username: "root"
+  password: "password"
+  database: "score_system"
+
+# 奖项分类配置 / Award Category Configuration
+award_categories:
+  # A类奖项 / A Category Awards
+  A:
+    - "国家级一等奖"
+    - "省级特等奖"
+    - "校长奖"
+  
+  # B类奖项 / B Category Awards
+  B:
+    - "省级一等奖"
+    - "市级一等奖"
+    - "校级一等奖"
+  
+  # C类奖项 (默认类别，未指定的奖项都归为C类) / C Category Awards (Default category, unspecified awards are classified as C)
+  C:
+    - "校级二等奖"
+    - "院级一等奖"
+
+# 加权方式配置 / Weighting Method Configuration
+weighting_methods:
+  # 默认加权方式 / Default Weighting Method
+  default:
+    gpa: 0.4      # 成绩单权重 / Transcript weight
+    awards_A: 0.3  # A类奖项权重 / A category award weight
+    awards_B: 0.2  # B类奖项权重 / B category award weight
+    awards_C: 0.1  # C类奖项权重 / C category award weight
+    volunteer: 0.1 # 志愿证明权重 / Volunteer proof weight
+  
+  # 另一种加权方式 / Another Weighting Method
+  method2:
+    gpa: 0.3
+    awards_A: 0.4
+    awards_B: 0.2
+    awards_C: 0.05
+    volunteer: 0.05
